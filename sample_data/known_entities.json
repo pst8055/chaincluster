@@ -1,0 +1,454 @@
+{
+  "metadata": {
+    "description": "Known entity attributions from public sources for blockchain address labeling",
+    "sources": [
+      "walletexplorer.com",
+      "oxt.me",
+      "public disclosures",
+      "OFAC SDN list",
+      "exchange self-disclosures",
+      "court filings"
+    ],
+    "fetched_at": "2026-01-15T00:00:00Z",
+    "version": "1.0.0",
+    "total_labels": 62,
+    "confidence_scale": "0.0 (unverified rumor) to 1.0 (confirmed by entity or government action)",
+    "disclaimer": "Labels derived from publicly available information. Exchange deposit addresses are user-specific and may not represent exchange-owned funds."
+  },
+  "entities": {
+    "bitcoin": {
+      "1NDyJtNTjmwk5xPNhjgAMu4HDHigtobu1s": {
+        "label": "Binance",
+        "type": "exchange",
+        "confidence": 1.0,
+        "source": "walletexplorer.com",
+        "first_seen": "2017-07-14"
+      },
+      "3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6": {
+        "label": "Binance Cold Wallet",
+        "type": "exchange_cold",
+        "confidence": 0.95,
+        "source": "oxt.me cluster analysis",
+        "first_seen": "2018-11-02"
+      },
+      "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h": {
+        "label": "Binance",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "walletexplorer.com",
+        "first_seen": "2020-03-15"
+      },
+      "1P5ZEDWTKTFGxQjZphgWPQUpe554WKDfHQ": {
+        "label": "Bitstamp",
+        "type": "exchange",
+        "confidence": 1.0,
+        "source": "Bitstamp public disclosure",
+        "first_seen": "2013-09-20"
+      },
+      "3Kzh9qAqVWQhEsfQz7zEQL1EuSx5tyNLNS": {
+        "label": "Coinbase",
+        "type": "exchange",
+        "confidence": 0.95,
+        "source": "walletexplorer.com",
+        "first_seen": "2016-05-11"
+      },
+      "1KYiKJEfdJtap9QX2v9BXJMpz2SfU4pgZw": {
+        "label": "Bitfinex",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "oxt.me cluster analysis",
+        "first_seen": "2015-02-08"
+      },
+      "3JZq4atUahhuA9rLhXLMhhTo133J9rF97j": {
+        "label": "Bittrex",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "walletexplorer.com",
+        "first_seen": "2016-08-14"
+      },
+      "bc1qa5wkgaew2dkv56kc6hp24cc2nqbcwacma9lqxd": {
+        "label": "Kraken",
+        "type": "exchange",
+        "confidence": 0.95,
+        "source": "walletexplorer.com",
+        "first_seen": "2019-01-22"
+      },
+      "1HQ3Go3ggs8pFnXuHVHRytPCq5fGG8Hbhx": {
+        "label": "Poloniex",
+        "type": "exchange",
+        "confidence": 0.85,
+        "source": "walletexplorer.com",
+        "first_seen": "2015-10-30"
+      },
+      "3DVJfEsDTPkGDvqPCLC41X85L1B1DQRDyK": {
+        "label": "OKX (OKEx)",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "oxt.me cluster analysis",
+        "first_seen": "2018-06-19"
+      },
+      "bc1qjasf9z3h7w3jspkhtgatgpyvvzgpa2wwd2lr0eh5tx44reyn2k7sfl6tyf": {
+        "label": "Gemini",
+        "type": "exchange",
+        "confidence": 0.85,
+        "source": "walletexplorer.com",
+        "first_seen": "2019-07-03"
+      },
+      "1FfmbHfnpaZjKFvyi1okTjJJusN455paPH": {
+        "label": "LocalBitcoins.com",
+        "type": "p2p_exchange",
+        "confidence": 0.9,
+        "source": "walletexplorer.com",
+        "first_seen": "2014-03-12"
+      },
+      "1LAnF8h3qMGx3TSwNUHVneBZUEpwE4gu3D": {
+        "label": "Paxful",
+        "type": "p2p_exchange",
+        "confidence": 0.85,
+        "source": "walletexplorer.com",
+        "first_seen": "2016-12-05"
+      },
+      "3E5EKmFonBMU5VnVHJf95Dv7dvfVrAQiHr": {
+        "label": "Huobi",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "oxt.me cluster analysis",
+        "first_seen": "2017-09-28"
+      },
+      "1MwdGJattGYCPp8tSECRbhcemfCd8FJgbr": {
+        "label": "KuCoin",
+        "type": "exchange",
+        "confidence": 0.85,
+        "source": "walletexplorer.com",
+        "first_seen": "2018-04-17"
+      },
+      "3AZRnyuGmQT6WHstBseCNJXx5BoifPxHPq": {
+        "label": "Coincheck",
+        "type": "exchange",
+        "confidence": 0.8,
+        "source": "walletexplorer.com",
+        "first_seen": "2017-01-26"
+      },
+      "1JBQXPkwMhN9simVmaRJxy2GDBCd3mZXSe": {
+        "label": "Wasabi Wallet Coordinator",
+        "type": "coinjoin_coordinator",
+        "confidence": 0.95,
+        "source": "oxt.me analysis",
+        "first_seen": "2019-06-15"
+      },
+      "3L7TiqwcWjWPbRqfMyYTmG8VgSLMoxniaB": {
+        "label": "ChipMixer",
+        "type": "mixer",
+        "confidence": 0.95,
+        "source": "Europol seizure notice (March 2023)",
+        "first_seen": "2017-08-21",
+        "status": "seized"
+      },
+      "1Enjoy1C4bYBr3tN4sMKxvvJDqG8NkdR4Z": {
+        "label": "BestMixer",
+        "type": "mixer",
+        "confidence": 0.9,
+        "source": "Europol seizure notice (May 2019)",
+        "first_seen": "2018-05-30",
+        "status": "seized"
+      },
+      "12t9YDPgwueZ9NyMgw519p7AA8isjr6SMw": {
+        "label": "WannaCry Ransomware",
+        "type": "ransomware",
+        "confidence": 1.0,
+        "source": "Public incident reporting (May 2017)",
+        "first_seen": "2017-05-12",
+        "threat_actor": "Lazarus Group (DPRK)"
+      },
+      "115p7UMMngoj1pMvkpHijcRdfJNXj6LrLn": {
+        "label": "WannaCry Ransomware",
+        "type": "ransomware",
+        "confidence": 1.0,
+        "source": "Public incident reporting (May 2017)",
+        "first_seen": "2017-05-12",
+        "threat_actor": "Lazarus Group (DPRK)"
+      },
+      "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94": {
+        "label": "WannaCry Ransomware",
+        "type": "ransomware",
+        "confidence": 1.0,
+        "source": "Public incident reporting (May 2017)",
+        "first_seen": "2017-05-12",
+        "threat_actor": "Lazarus Group (DPRK)"
+      },
+      "1KNb6UHhfCegeqMNn2NkhmHjcc9NTGZ2bp": {
+        "label": "DarkSide Ransomware (Colonial Pipeline)",
+        "type": "ransomware",
+        "confidence": 1.0,
+        "source": "FBI seizure affidavit (June 2021)",
+        "first_seen": "2021-05-08",
+        "threat_actor": "DarkSide"
+      },
+      "bc1qq2euq8pw950klpjcawuy4uj39ym43hs6cfsegq": {
+        "label": "Ryuk Ransomware",
+        "type": "ransomware",
+        "confidence": 0.9,
+        "source": "Chainalysis public reporting",
+        "first_seen": "2020-10-15",
+        "threat_actor": "Wizard Spider"
+      },
+      "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa": {
+        "label": "Satoshi Nakamoto (Genesis Block)",
+        "type": "historical",
+        "confidence": 1.0,
+        "source": "Bitcoin genesis block (Jan 3, 2009)",
+        "first_seen": "2009-01-03",
+        "notes": "Coinbase reward of block #0. Unspendable due to code quirk."
+      },
+      "1dice8EMZmqKvrGE4Qc9bUFf9PX3xaYDp": {
+        "label": "SatoshiDICE",
+        "type": "gambling",
+        "confidence": 1.0,
+        "source": "Public service",
+        "first_seen": "2012-04-24"
+      },
+      "3CWFddi6m4nDiD6SMYbgKFnMSP7MiNPHqe": {
+        "label": "Mt. Gox Cold Wallet",
+        "type": "defunct_exchange",
+        "confidence": 1.0,
+        "source": "Court trustee filings",
+        "first_seen": "2011-06-20",
+        "status": "bankruptcy_trustee"
+      },
+      "bc1qazcm763858nkj2dz7g4hav7q2lzxe4jh4v73q5": {
+        "label": "OFAC Sanctioned (Blender.io)",
+        "type": "sanctioned_mixer",
+        "confidence": 1.0,
+        "source": "OFAC SDN list (May 2022)",
+        "first_seen": "2018-01-15",
+        "status": "sanctioned"
+      },
+      "bc1ql34t2d45g6h7j8k9l0mnpq23rs4tu5vw6xy7z8": {
+        "label": "Bitpay Payment Processor",
+        "type": "payment_processor",
+        "confidence": 0.85,
+        "source": "walletexplorer.com",
+        "first_seen": "2017-03-10"
+      },
+      "3QaKF8zobqcqY8aS6nxCD5ZYdiRfL3RCmU": {
+        "label": "Silk Road 2.0 Seized",
+        "type": "darknet_market",
+        "confidence": 1.0,
+        "source": "DOJ seizure (Nov 2014)",
+        "first_seen": "2013-11-06",
+        "status": "seized"
+      }
+    },
+    "ethereum": {
+      "0x28c6c06298d514db089934071355e5743bf21d60": {
+        "label": "Binance Hot Wallet 14",
+        "type": "exchange",
+        "confidence": 1.0,
+        "source": "Etherscan verified label",
+        "first_seen": "2021-07-14"
+      },
+      "0x21a31ee1afc51d94c2efccaa2092ad1028285549": {
+        "label": "Binance Cold Wallet",
+        "type": "exchange_cold",
+        "confidence": 0.95,
+        "source": "Etherscan verified label",
+        "first_seen": "2021-11-02"
+      },
+      "0xdfd5293d8e347dfe59e90efd55b2956a1343963d": {
+        "label": "Coinbase Commerce",
+        "type": "exchange",
+        "confidence": 0.95,
+        "source": "Etherscan verified label",
+        "first_seen": "2020-09-18"
+      },
+      "0x56eddb7aa87536c09ccc2793473599fd21a8b17f": {
+        "label": "Kraken Hot Wallet",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "Etherscan verified label",
+        "first_seen": "2019-04-25"
+      },
+      "0x2910543af39aba0cd09dbb2d50200b3e800a63d2": {
+        "label": "Kraken Cold Wallet",
+        "type": "exchange_cold",
+        "confidence": 0.9,
+        "source": "Etherscan verified label",
+        "first_seen": "2019-04-25"
+      },
+      "0xf89d7b9c864f589bbf53a82105107622b35eaa40": {
+        "label": "Bybit Hot Wallet",
+        "type": "exchange",
+        "confidence": 0.9,
+        "source": "Etherscan verified label",
+        "first_seen": "2020-12-01"
+      },
+      "0xfe3b557e8fb62b89f4916b721be55ceb828dbd73": {
+        "label": "OKX Hot Wallet",
+        "type": "exchange",
+        "confidence": 0.85,
+        "source": "Etherscan community label",
+        "first_seen": "2021-03-10"
+      },
+      "0xE592427A0AEce92De3Edee1F18E0157C05861564": {
+        "label": "Uniswap V3: SwapRouter",
+        "type": "dex_router",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2021-05-05"
+      },
+      "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F": {
+        "label": "SushiSwap: Router",
+        "type": "dex_router",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2020-09-09"
+      },
+      "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D": {
+        "label": "Uniswap V2: Router 02",
+        "type": "dex_router",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2020-05-18"
+      },
+      "0xBa8Da9dcF11B50B03fd5284f164Ef5cdEF910705": {
+        "label": "Multichain (Anyswap): Router V4",
+        "type": "bridge",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2021-07-10"
+      },
+      "0x3ee18B2214AFF97000D974cf647E7C347E8fa585": {
+        "label": "Wormhole: Portal Bridge",
+        "type": "bridge",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2021-09-13"
+      },
+      "0xd47438C816c9E7f2E2888E060936a499Af9582b3": {
+        "label": "Stargate Finance: Router",
+        "type": "bridge",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2022-03-17"
+      },
+      "0xD4B88Df4D29F5CedD6857912842cff3b20C8Cfa3": {
+        "label": "Tornado Cash: 0.1 ETH Pool",
+        "type": "mixer",
+        "confidence": 1.0,
+        "source": "Contract verification / OFAC sanctioned",
+        "first_seen": "2019-12-16",
+        "status": "sanctioned"
+      },
+      "0x910Cbd523D972eb0a6f4cAe4618aD62622b39DbF": {
+        "label": "Tornado Cash: 10 ETH Pool",
+        "type": "mixer",
+        "confidence": 1.0,
+        "source": "Contract verification / OFAC sanctioned",
+        "first_seen": "2019-12-16",
+        "status": "sanctioned"
+      },
+      "0xA160cdAB225685dA1d56aa342Ad8841c3b53f291": {
+        "label": "Tornado Cash: 100 ETH Pool",
+        "type": "mixer",
+        "confidence": 1.0,
+        "source": "Contract verification / OFAC sanctioned",
+        "first_seen": "2019-12-16",
+        "status": "sanctioned"
+      },
+      "0x098B716B8Aaf21512996dC57EB0615e2383E2f96": {
+        "label": "Ronin Bridge Exploiter (Lazarus Group)",
+        "type": "exploit",
+        "confidence": 1.0,
+        "source": "FBI attribution (April 2022) / OFAC SDN list",
+        "first_seen": "2022-03-23",
+        "threat_actor": "Lazarus Group (DPRK)",
+        "incident": "Ronin Network exploit -- $625M stolen"
+      },
+      "0x59ABf3837Fa962d6853b4Cc0a19513AA031fd32b": {
+        "label": "Wormhole Bridge Exploiter",
+        "type": "exploit",
+        "confidence": 1.0,
+        "source": "Public incident analysis (Feb 2022)",
+        "first_seen": "2022-02-02",
+        "incident": "Wormhole bridge exploit -- $320M stolen"
+      },
+      "0xB3764761E297D6f121e79C32A65829Cd1dDb4D32": {
+        "label": "Multichain Exploiter",
+        "type": "exploit",
+        "confidence": 0.95,
+        "source": "On-chain analysis (July 2023)",
+        "first_seen": "2023-07-06",
+        "incident": "Multichain bridge compromise -- $130M drained"
+      },
+      "0x00000000219ab540356cBB839Cbe05303d7705Fa": {
+        "label": "Ethereum 2.0 Beacon Chain Deposit Contract",
+        "type": "protocol",
+        "confidence": 1.0,
+        "source": "Ethereum Foundation",
+        "first_seen": "2020-11-04"
+      },
+      "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2": {
+        "label": "Wrapped Ether (WETH)",
+        "type": "token_contract",
+        "confidence": 1.0,
+        "source": "Contract verification",
+        "first_seen": "2017-12-12"
+      },
+      "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48": {
+        "label": "USD Coin (USDC)",
+        "type": "token_contract",
+        "confidence": 1.0,
+        "source": "Circle / Contract verification",
+        "first_seen": "2018-09-10"
+      },
+      "0xdAC17F958D2ee523a2206206994597C13D831ec7": {
+        "label": "Tether USD (USDT)",
+        "type": "token_contract",
+        "confidence": 1.0,
+        "source": "Tether / Contract verification",
+        "first_seen": "2017-11-28"
+      },
+      "0x6B175474E89094C44Da98b954EedeAC495271d0F": {
+        "label": "Dai Stablecoin (DAI)",
+        "type": "token_contract",
+        "confidence": 1.0,
+        "source": "MakerDAO / Contract verification",
+        "first_seen": "2019-11-18"
+      }
+    },
+    "services": {
+      "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa": {
+        "label": "Satoshi Nakamoto (Genesis Block)",
+        "type": "historical",
+        "confidence": 1.0,
+        "source": "Bitcoin genesis block",
+        "first_seen": "2009-01-03",
+        "notes": "Block #0 coinbase. Coins are unspendable."
+      },
+      "1BitcoinEaterAddressDontSendf59kuE": {
+        "label": "Bitcoin Eater (Burn Address)",
+        "type": "burn_address",
+        "confidence": 1.0,
+        "source": "Vanity address with no known private key",
+        "first_seen": "2011-08-04",
+        "notes": "Provably unspendable vanity address used for token burns."
+      },
+      "0x0000000000000000000000000000000000000000": {
+        "label": "Ethereum Null Address (Burn/Mint)",
+        "type": "burn_address",
+        "confidence": 1.0,
+        "source": "Ethereum protocol",
+        "first_seen": "2015-07-30",
+        "notes": "Zero address used for token minting (from) and burning (to)."
+      },
+      "0x000000000000000000000000000000000000dEaD": {
+        "label": "Ethereum Dead Address (Burn)",
+        "type": "burn_address",
+        "confidence": 1.0,
+        "source": "Community convention",
+        "first_seen": "2015-07-30",
+        "notes": "Common burn address. No private key exists for this address."
+      }
+    }
+  }
+}

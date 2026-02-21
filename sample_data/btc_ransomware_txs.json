@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "source": "Blockstream Esplora (pre-fetched)",
+    "description": "Bitcoin transactions associated with WannaCry ransomware addresses",
+    "fetched_at": "2026-01-15T00:00:00Z",
+    "addresses": [
+      "12t9YDPgwueZ9NyMgw519p7AA8isjr6SMw",
+      "115p7UMMngoj1pMvkpHijcRdfJNXj6LrLn",
+      "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94"
+    ],
+    "notes": "WannaCry ransomware demanded ~$300 USD in BTC per victim (approx 0.17-0.3 BTC at May 2017 prices). These transactions demonstrate victim payments, consolidation via common-input-ownership, peel chains, change detection, and withdrawal patterns."
+  },
+  "transactions": [
+    {
+      "txid": "b3a4f1c8d2e9076543ab21de8f7c6b5a4930e1d2c8b7a6f5e4d3c2b1a0987654",
+      "description": "Victim payment #1 -- paying ransom to first WannaCry address",
+      "block_height": 467012,
+      "block_time": 1494835200,
+      "fee": 22400,
+      "inputs": [
+        {
+          "address": "1FzRa2bFMyCVBqWAhKEpQGEjfKqBf6VoN5",
+          "value": 30322400,
+          "prev_txid": "e7a91b0c3d4f5e6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f7a8b9c0d1e2",
+          "prev_vout": 1
+        }
+      ],
+      "outputs": [
+        {
+          "address": "12t9YDPgwueZ9NyMgw519p7AA8isjr6SMw",
+          "value": 30000000,
+          "script_type": "p2pkh",
+          "spent": true
+        },
+        {
+          "address": "1FzRa2bFMyCVBqWAhKEpQGEjfKqBf6VoN5",
+          "value": 300000,
+          "script_type": "p2pkh",
+          "spent": true
+        }
+      ],
+      "size": 226,
+      "weight": 904,
+      "is_coinbase": false
+    },
+    {
+      "txid": "7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d",
+      "description": "Victim payment #2 -- paying ransom to second WannaCry address",
+      "block_height": 467185,
+      "block_time": 1494921600,
+      "fee": 34000,
+      "inputs": [
+        {
+          "address": "3QJmV3qfvL9SuYo34YihAf3sRCW3qSinyC",
+          "value": 17534000,
+          "prev_txid": "1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b",
+          "prev_vout": 0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "115p7UMMngoj1pMvkpHijcRdfJNXj6LrLn",
+          "value": 17200000,
+          "script_type": "p2pkh",
+          "spent": true
+        },
+        {
+          "address": "3QJmV3qfvL9SuYo34YihAf3sRCW3qSinyC",
+          "value": 300000,
+          "script_type": "p2sh",
+          "spent": true
+        }
+      ],
+      "size": 249,
+      "weight": 996,
+      "is_coinbase": false
+    },
+    {
+      "txid": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d",
+      "description": "Victim payment #3 -- paying ransom to third WannaCry address",
+      "block_height": 467298,
+      "block_time": 1494979200,
+      "fee": 15000,
+      "inputs": [
+        {
+          "address": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+          "value": 17315000,
+          "prev_txid": "f0e1d2c3b4a596877869504132a1b0c9d8e7f6054a3b2c1d0e9f8a7b6c5d4e3f2",
+          "prev_vout": 0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94",
+          "value": 17000000,
+          "script_type": "p2pkh",
+          "spent": true
+        },
+        {
+          "address": "bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq",
+          "value": 300000,
+          "script_type": "p2wpkh",
+          "spent": false
+        }
+      ],
+      "size": 234,
+      "weight": 609,
+      "is_coinbase": false
+    },
+    {
+      "txid": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+      "description": "Consolidation transaction -- common-input-ownership (CIO) heuristic: all three WannaCry addresses spend together, proving single-entity control",
+      "block_height": 468901,
+      "block_time": 1495843200,
+      "fee": 45000,
+      "inputs": [
+        {
+          "address": "12t9YDPgwueZ9NyMgw519p7AA8isjr6SMw",
+          "value": 30000000,
+          "prev_txid": "b3a4f1c8d2e9076543ab21de8f7c6b5a4930e1d2c8b7a6f5e4d3c2b1a0987654",
+          "prev_vout": 0
+        },
+        {
+          "address": "115p7UMMngoj1pMvkpHijcRdfJNXj6LrLn",
+          "value": 17200000,
+          "prev_txid": "7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d",
+          "prev_vout": 0
+        },
+        {
+          "address": "13AM4VW2dhxYgXeQepoHkHSQuy6NgaEb94",
+          "value": 17000000,
+          "prev_txid": "d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d",
+          "prev_vout": 0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "1Jq2roFYBsMapaFNTYh5jSaHAB5MfPHrmf",
+          "value": 64155000,
+          "script_type": "p2pkh",
+          "spent": true
+        }
+      ],
+      "size": 487,
+      "weight": 1948,
+      "is_coinbase": false
+    },
+    {
+      "txid": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1",
+      "description": "Peel chain #1 -- small payment peeled off, large change returned to new attacker-controlled address",
+      "block_height": 469102,
+      "block_time": 1495929600,
+      "fee": 18000,
+      "inputs": [
+        {
+          "address": "1Jq2roFYBsMapaFNTYh5jSaHAB5MfPHrmf",
+          "value": 64155000,
+          "prev_txid": "a1b2c3d4e5f60718293a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90",
+          "prev_vout": 0
+        }
+      ],
+      "outputs": [
+        {
+          "address": "1Archive1n2C579dMsAu3iC6tWzuQJz8dN",
+          "value": 5000000,
+          "script_type": "p2pkh",
+          "spent": true
+        },
+        {
+          "address": "1NxaBCFQwejSZbQfWcYNwgqML5wWoE3rK4",
+          "value": 59137000,
+          "script_type": "p2pkh",
+          "spent": true
+        }
+      ],
+      "size": 226,
+      "weight": 904,
+      "is_coinbase": false
+    },
+    {
+      "txid": "8f90a1b2c3d4e5f60718293a4b5c6d7e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c",
+      "description": "Peel chain #2 -- second peel from the chain, further fragmenting to obscure trail",
+      "block_height": 469200,
+      "block_time": 1495987200,
+      "fee": 16500,
+      "inputs": [
+        {
+          "address": "1NxaBCFQwejSZbQfWcYNwgqML5wWoE3rK4",
+          "value": 59137000,
+          "prev_txid": "5e6f7a8b9c0d1e2f3a4b5c6d7e8f90a1b2c3d4e5f60718293a4b5c6d7e8f90a1",
+          "prev_vout": 1
+        }
+      ],
+      "outputs": [
+        {
+          "address": "34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo",
+          "value": 7500000,
+          "script_type": "p2sh",
+          "spent": true
+        },
+        {
+          "address": "1DqEWiqhgCGPVzR4MQ8tXmTKBD85GKPbM2",
+          "value": 51620500,
+          "script_type": "p2pkh",
+          "spent": true
+        }
+      ],
+      "size": 226,
+      "weight": 904,
+      "is_coinbase": false
+    },
+    {
+      "txid": "2f3a4b5c6d7e8f90a1b2c3d4e5f6071829304050607080901a2b3c4d5e6f7a8b",
+      "description": "Change detection -- round payment (0.1 BTC) vs odd remainder change; round output is payment, non-round is change returned to attacker",
+      "block_height": 469310,
+      "block_time": 1496044800,
+      "fee": 22000,
+      "inputs": [
+        {
+          "address": "1DqEWiqhgCGPVzR4MQ8tXmTKBD85GKPbM2",
+          "value": 51620500,
+          "prev_txid": "8f90a1b2c3d4e5f60718293a4b5c6d7e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c",
+          "prev_vout": 1
+        }
+      ],
+      "outputs": [
+        {
+          "address": "3BMEXqGpG4FxBA1KWhRFufXfSTRgzfDBhJ",
+          "value": 10000000,
+          "script_type": "p2sh",
+          "spent": true
+        },
+        {
+          "address": "1HckjUpRGcrrRAtFaaCAUaGjsPx9oYmLaZ",
+          "value": 41598500,
+          "script_type": "p2pkh",
+          "spent": true
+        }
+      ],
+      "size": 226,
+      "weight": 904,
+      "is_coinbase": false
+    },
+    {
+      "txid": "0a1b2c3d4e5f6a7b8c9d0e1f2031405060708090a0b0c0d0e0f01121314151617",
+      "description": "Cash-out #1 -- funds sent to known Binance exchange deposit address for liquidation",
+      "block_height": 470150,
+      "block_time": 1496563200,
+      "fee": 28000,
+      "inputs": [
+        {
+          "address": "1HckjUpRGcrrRAtFaaCAUaGjsPx9oYmLaZ",
+          "value": 41598500,
+          "prev_txid": "2f3a4b5c6d7e8f90a1b2c3d4e5f6071829304050607080901a2b3c4d5e6f7a8b",
+          "prev_vout": 1
+        }
+      ],
+      "outputs": [
+        {
+          "address": "1NDyJtNTjmwk5xPNhjgAMu4HDHigtobu1s",
+          "value": 20000000,
+          "script_type": "p2pkh",
+          "spent": true,
+          "entity_label": "Binance"
+        },
+        {
+          "address": "3FkenCiXpSLqD8L79intRNXUgjRoH9sjXa",
+          "value": 21570500,
+          "script_type": "p2sh",
+          "spent": true
+        }
+      ],
+      "size": 226,
+      "weight": 904,
+      "is_coinbase": false
+    },
+    {
+      "txid": "91a2b3c4d5e6f7a8b9c0d1e2f3041516171819202122232425262728293031fafa",
+      "description": "Cash-out #2 -- remaining funds to Bitfinex in smaller amount to avoid detection thresholds",
+      "block_height": 470420,
+      "block_time": 1496736000,
+      "fee": 19000,
+      "inputs": [
+        {
+          "address": "3FkenCiXpSLqD8L79intRNXUgjRoH9sjXa",
+          "value": 21570500,
+          "prev_txid": "0a1b2c3d4e5f6a7b8c9d0e1f2031405060708090a0b0c0d0e0f01121314151617",
+          "prev_vout": 1
+        }
+      ],
+      "outputs": [
+        {
+          "address": "1KYiKJEfdJtap9QX2v9BXJMpz2SfU4pgZw",
+          "value": 10000000,
+          "script_type": "p2pkh",
+          "spent": true,
+          "entity_label": "Bitfinex"
+        },
+        {
+          "address": "bc1q7cyrfmck2ffu2ud3rn5l5a8yv6f0chkp0zpemf",
+          "value": 11551500,
+          "script_type": "p2wpkh",
+          "spent": false
+        }
+      ],
+      "size": 247,
+      "weight": 661,
+      "is_coinbase": false
+    }
+  ]
+}

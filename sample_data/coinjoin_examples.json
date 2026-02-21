@@ -1,0 +1,1089 @@
+{
+  "metadata": {
+    "description": "Example CoinJoin transactions for privacy detection testing",
+    "source": "Synthetic samples modeled after real Wasabi, Whirlpool, and JoinMarket CoinJoin structures",
+    "fetched_at": "2026-01-15T00:00:00Z",
+    "notes": "CoinJoin transactions combine multiple users' inputs and outputs in a single transaction, making it difficult to link specific inputs to specific outputs. Each protocol has distinct structural fingerprints."
+  },
+  "wasabi_coinjoin": {
+    "txid": "c4a1e8d2f3b5967081a2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4",
+    "description": "Wasabi Wallet CoinJoin -- coordinator-based mixing with large anonymity set. Equal-value outputs at 0.1 BTC denomination, with change outputs of varying amounts.",
+    "block_height": 820145,
+    "block_time": 1701388800,
+    "fee": 250000,
+    "detection_signals": {
+      "equal_output_count": 50,
+      "equal_output_value": 10000000,
+      "unique_input_addresses": 52,
+      "change_outputs": 52,
+      "anonymity_set": 50
+    },
+    "inputs": [
+      {
+        "address": "bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4",
+        "value": 10450000,
+        "prev_txid": "0101010101010101010101010101010101010101010101010101010101010101",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1q5rvk3g0t6dkr8mchaz4pjzcf9q2k7f7y3kn2pv",
+        "value": 10380000,
+        "prev_txid": "0202020202020202020202020202020202020202020202020202020202020202",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h",
+        "value": 10520000,
+        "prev_txid": "0303030303030303030303030303030303030303030303030303030303030303",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qnkf7u9a0vlygz7n6z3k5d9xjm5q2p7va8ht3r",
+        "value": 10290000,
+        "prev_txid": "0404040404040404040404040404040404040404040404040404040404040404",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qa3s9ggfvup95j6ehmxa2z47rg6xr4fqt0kclwd",
+        "value": 10610000,
+        "prev_txid": "0505050505050505050505050505050505050505050505050505050505050505",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qx2y3z4a5b6c7d8e9f0a1b2c3d4e5f6a7b8c9d0",
+        "value": 10340000,
+        "prev_txid": "0606060606060606060606060606060606060606060606060606060606060606",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qp7h9d4r3f5t6y2e8w1a0s9d3f5g7h1j3k5l7m9",
+        "value": 10470000,
+        "prev_txid": "0707070707070707070707070707070707070707070707070707070707070707",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1ql4m7n8v2c3x5z6a7b8d9e0f1g2h3j4k5l6m7n8",
+        "value": 10550000,
+        "prev_txid": "0808080808080808080808080808080808080808080808080808080808080808",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qr9s0t1u2v3w4x5y6z7a8b9c0d1e2f3g4h5j6k7",
+        "value": 10410000,
+        "prev_txid": "0909090909090909090909090909090909090909090909090909090909090909",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qz1a2b3c4d5e6f7g8h9j0k1l2m3n4p5q6r7s8t9",
+        "value": 10330000,
+        "prev_txid": "0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qe5f6g7h8j9k0l1m2n3p4q5r6s7t8u9v0w1x2y3",
+        "value": 10490000,
+        "prev_txid": "0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b0b",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qt8u9v0w1x2y3z4a5b6c7d8e9f0g1h2j3k4l5m6",
+        "value": 10580000,
+        "prev_txid": "0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qn7p8q9r0s1t2u3v4w5x6y7z8a9b0c1d2e3f4g5",
+        "value": 10270000,
+        "prev_txid": "0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qh6j7k8l9m0n1p2q3r4s5t6u7v8w9x0y1z2a3b4",
+        "value": 10640000,
+        "prev_txid": "0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e0e",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qc5d6e7f8g9h0j1k2l3m4n5p6q7r8s9t0u1v2w3",
+        "value": 10360000,
+        "prev_txid": "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qw4x5y6z7a8b9c0d1e2f3g4h5j6k7l8m9n0p1q2",
+        "value": 10500000,
+        "prev_txid": "1010101010101010101010101010101010101010101010101010101010101010",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qr3s4t5u6v7w8x9y0z1a2b3c4d5e6f7g8h9j0k1",
+        "value": 10420000,
+        "prev_txid": "1111111111111111111111111111111111111111111111111111111111111111",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1ql2m3n4p5q6r7s8t9u0v1w2x3y4z5a6b7c8d9e0",
+        "value": 10310000,
+        "prev_txid": "1212121212121212121212121212121212121212121212121212121212121212",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qf1g2h3j4k5l6m7n8p9q0r1s2t3u4v5w6x7y8z9",
+        "value": 10570000,
+        "prev_txid": "1313131313131313131313131313131313131313131313131313131313131313",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qa0b1c2d3e4f5g6h7j8k9l0m1n2p3q4r5s6t7u8",
+        "value": 10460000,
+        "prev_txid": "1414141414141414141414141414141414141414141414141414141414141414",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qv9w0x1y2z3a4b5c6d7e8f9g0h1j2k3l4m5n6p7",
+        "value": 10390000,
+        "prev_txid": "1515151515151515151515151515151515151515151515151515151515151515",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qq8r9s0t1u2v3w4x5y6z7a8b9c0d1e2f3g4h5j6",
+        "value": 10530000,
+        "prev_txid": "1616161616161616161616161616161616161616161616161616161616161616",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qk7l8m9n0p1q2r3s4t5u6v7w8x9y0z1a2b3c4d5",
+        "value": 10280000,
+        "prev_txid": "1717171717171717171717171717171717171717171717171717171717171717",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qe6f7g8h9j0k1l2m3n4p5q6r7s8t9u0v1w2x3y4",
+        "value": 10620000,
+        "prev_txid": "1818181818181818181818181818181818181818181818181818181818181818",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qy5z6a7b8c9d0e1f2g3h4j5k6l7m8n9p0q1r2s3",
+        "value": 10440000,
+        "prev_txid": "1919191919191919191919191919191919191919191919191919191919191919",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qt4u5v6w7x8y9z0a1b2c3d4e5f6g7h8j9k0l1m2",
+        "value": 10350000,
+        "prev_txid": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qn3p4q5r6s7t8u9v0w1x2y3z4a5b6c7d8e9f0g1",
+        "value": 10510000,
+        "prev_txid": "1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b1b",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qh2j3k4l5m6n7p8q9r0s1t2u3v4w5x6y7z8a9b0",
+        "value": 10480000,
+        "prev_txid": "1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qb1c2d3e4f5g6h7j8k9l0m1n2p3q4r5s6t7u8v9",
+        "value": 10300000,
+        "prev_txid": "1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d1d",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qw0x1y2z3a4b5c6d7e8f9g0h1j2k3l4m5n6p7q8",
+        "value": 10590000,
+        "prev_txid": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qq9r0s1t2u3v4w5x6y7z8a9b0c1d2e3f4g5h6j7",
+        "value": 10430000,
+        "prev_txid": "1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qk8l9m0n1p2q3r4s5t6u7v8w9x0y1z2a3b4c5d6",
+        "value": 10370000,
+        "prev_txid": "2020202020202020202020202020202020202020202020202020202020202020",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qf7g8h9j0k1l2m3n4p5q6r7s8t9u0v1w2x3y4z5",
+        "value": 10560000,
+        "prev_txid": "2121212121212121212121212121212121212121212121212121212121212121",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qz6a7b8c9d0e1f2g3h4j5k6l7m8n9p0q1r2s3t4",
+        "value": 10250000,
+        "prev_txid": "2222222222222222222222222222222222222222222222222222222222222222",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qu5v6w7x8y9z0a1b2c3d4e5f6g7h8j9k0l1m2n3",
+        "value": 10630000,
+        "prev_txid": "2323232323232323232323232323232323232323232323232323232323232323",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qp4q5r6s7t8u9v0w1x2y3z4a5b6c7d8e9f0g1h2",
+        "value": 10400000,
+        "prev_txid": "2424242424242424242424242424242424242424242424242424242424242424",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qj3k4l5m6n7p8q9r0s1t2u3v4w5x6y7z8a9b0c1",
+        "value": 10320000,
+        "prev_txid": "2525252525252525252525252525252525252525252525252525252525252525",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qd2e3f4g5h6j7k8l9m0n1p2q3r4s5t6u7v8w9x0",
+        "value": 10540000,
+        "prev_txid": "2626262626262626262626262626262626262626262626262626262626262626",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qy1z2a3b4c5d6e7f8g9h0j1k2l3m4n5p6q7r8s9",
+        "value": 10460000,
+        "prev_txid": "2727272727272727272727272727272727272727272727272727272727272727",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qs0t1u2v3w4x5y6z7a8b9c0d1e2f3g4h5j6k7l8",
+        "value": 10380000,
+        "prev_txid": "2828282828282828282828282828282828282828282828282828282828282828",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qm9n0p1q2r3s4t5u6v7w8x9y0z1a2b3c4d5e6f7",
+        "value": 10600000,
+        "prev_txid": "2929292929292929292929292929292929292929292929292929292929292929",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qg8h9j0k1l2m3n4p5q6r7s8t9u0v1w2x3y4z5a6",
+        "value": 10260000,
+        "prev_txid": "2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qb7c8d9e0f1g2h3j4k5l6m7n8p9q0r1s2t3u4v5",
+        "value": 10490000,
+        "prev_txid": "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qv6w7x8y9z0a1b2c3d4e5f6g7h8j9k0l1m2n3p4",
+        "value": 10410000,
+        "prev_txid": "2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qq5r6s7t8u9v0w1x2y3z4a5b6c7d8e9f0g1h2j3",
+        "value": 10350000,
+        "prev_txid": "2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d2d",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qk4l5m6n7p8q9r0s1t2u3v4w5x6y7z8a9b0c1d2",
+        "value": 10570000,
+        "prev_txid": "2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e2e",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qe3f4g5h6j7k8l9m0n1p2q3r4s5t6u7v8w9x0y1",
+        "value": 10430000,
+        "prev_txid": "2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f2f",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qz2a3b4c5d6e7f8g9h0j1k2l3m4n5p6q7r8s9t0",
+        "value": 10300000,
+        "prev_txid": "3030303030303030303030303030303030303030303030303030303030303030",
+        "prev_vout": 3
+      },
+      {
+        "address": "bc1qt1u2v3w4x5y6z7a8b9c0d1e2f3g4h5j6k7l8m9",
+        "value": 10550000,
+        "prev_txid": "3131313131313131313131313131313131313131313131313131313131313131",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1qn0p1q2r3s4t5u6v7w8x9y0z1a2b3c4d5e6f7g8",
+        "value": 10480000,
+        "prev_txid": "3232323232323232323232323232323232323232323232323232323232323232",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1qh9j0k1l2m3n4p5q6r7s8t9u0v1w2x3y4z5a6b7",
+        "value": 10370000,
+        "prev_txid": "3333333333333333333333333333333333333333333333333333333333333333",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1qc8d9e0f1g2h3j4k5l6m7n8p9q0r1s2t3u4v5w6",
+        "value": 10620000,
+        "prev_txid": "3434343434343434343434343434343434343434343434343434343434343434",
+        "prev_vout": 3
+      }
+    ],
+    "outputs": [
+      {
+        "address": "bc1qaout00qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qbout01qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qcout02qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qdout03qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qeout04qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qfout05qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qgout06qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qhout07qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qjout08qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qkout09qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qlout10qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qmout11qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qnout12qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qpout13qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qqout14qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qrout15qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qsout16qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qtout17qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1quout18qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qvout19qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qwout20qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qxout21qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qyout22qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qzout23qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q0out24qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q1out25qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q2out26qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q3out27qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q4out28qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q5out29qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q6out30qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q7out31qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q8out32qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1q9out33qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qAout34qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qBout35qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qCout36qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qDout37qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qEout38qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qFout39qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qGout40qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qHout41qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qJout42qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qKout43qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qLout44qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qMout45qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qNout46qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qPout47qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qQout48qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qRout49qqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 10000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qchange00qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 450000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange01qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 380000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange02qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 520000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange03qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 290000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange04qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 610000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange05qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 340000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange06qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 470000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange07qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 550000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange08qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 410000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange09qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 330000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange10qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 490000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange11qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 580000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange12qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 270000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange13qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 640000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange14qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 360000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange15qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 500000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange16qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 420000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange17qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 310000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange18qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 570000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange19qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 460000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange20qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 390000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange21qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 530000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange22qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 280000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange23qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 620000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange24qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 440000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange25qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 350000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange26qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 510000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange27qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 480000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange28qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 300000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange29qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 590000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange30qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 430000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange31qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 370000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange32qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 560000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange33qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 250000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange34qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 630000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange35qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 400000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange36qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 320000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange37qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 540000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange38qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 460000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange39qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 380000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange40qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 600000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange41qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 260000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange42qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 490000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange43qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 410000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange44qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 350000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange45qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 570000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange46qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 430000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange47qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 300000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange48qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 550000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange49qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 480000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange50qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 370000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      },
+      {
+        "address": "bc1qchange51qqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "value": 620000,
+        "script_type": "p2wpkh",
+        "is_change": true
+      }
+    ],
+    "size": 18750,
+    "weight": 32400,
+    "is_coinbase": false
+  },
+  "whirlpool_coinjoin": {
+    "txid": "e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9",
+    "description": "Samourai Whirlpool CoinJoin -- exactly 5 inputs and 5 outputs, all outputs identical (0.05 BTC pool). Whirlpool's fixed pool denomination and 5-participant structure make it highly recognizable.",
+    "block_height": 819500,
+    "block_time": 1701302400,
+    "fee": 25000,
+    "detection_signals": {
+      "exact_input_count": 5,
+      "exact_output_count": 5,
+      "all_outputs_equal": true,
+      "output_denomination": 5000000,
+      "pool_name": "0.05 BTC",
+      "anonymity_set": 5
+    },
+    "inputs": [
+      {
+        "address": "bc1qwf7c0e9d2a1b3c4d5e6f7a8b9c0d1e2f3a4b5c",
+        "value": 5010000,
+        "prev_txid": "1111222233334444555566667777888899990000aaaabbbbccccddddeeeeffff",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1q8g6h5j4k3l2m1n0p9q8r7s6t5u4v3w2x1y0z9a",
+        "value": 5008000,
+        "prev_txid": "2222333344445555666677778888999900001111bbbbccccddddeeeeffffaaaa",
+        "prev_vout": 1
+      },
+      {
+        "address": "bc1q3k2l1m0n9p8q7r6s5t4u3v2w1x0y9z8a7b6c5d",
+        "value": 5012000,
+        "prev_txid": "3333444455556666777788889999000011112222ccccddddeeeeffffaaaabbbb",
+        "prev_vout": 0
+      },
+      {
+        "address": "bc1q6n5p4q3r2s1t0u9v8w7x6y5z4a3b2c1d0e9f8g",
+        "value": 5006000,
+        "prev_txid": "4444555566667777888899990000111122223333ddddeeeeffffaaaabbbbcccc",
+        "prev_vout": 2
+      },
+      {
+        "address": "bc1q9q8r7s6t5u4v3w2x1y0z9a8b7c6d5e4f3g2h1j",
+        "value": 5014000,
+        "prev_txid": "5555666677778888999900001111222233334444eeeeffffaaaabbbbccccdddd",
+        "prev_vout": 0
+      }
+    ],
+    "outputs": [
+      {
+        "address": "bc1qzz99yy88xx77ww66vv55uu44tt33ss22rr11qq0",
+        "value": 5000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qaa11bb22cc33dd44ee55ff66gg77hh88jj99kk0",
+        "value": 5000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qll00mm99nn88pp77qq66rr55ss44tt33uu22vv0",
+        "value": 5000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qww11xx22yy33zz44aa55bb66cc77dd88ee99ff0",
+        "value": 5000000,
+        "script_type": "p2wpkh"
+      },
+      {
+        "address": "bc1qgg00hh11jj22kk33ll44mm55nn66pp77qq88rr0",
+        "value": 5000000,
+        "script_type": "p2wpkh"
+      }
+    ],
+    "size": 720,
+    "weight": 1548,
+    "is_coinbase": false
+  },
+  "joinmarket_coinjoin": {
+    "txid": "f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2",
+    "description": "JoinMarket CoinJoin -- maker/taker model. Makers provide liquidity for a fee, taker initiates the join. 5 inputs (1 taker + 4 makers), 6 outputs (4 maker equal outputs + 1 taker payment + 1 taker change). Maker outputs are equal, taker output differs.",
+    "block_height": 818200,
+    "block_time": 1701100800,
+    "fee": 18000,
+    "detection_signals": {
+      "input_count": 5,
+      "output_count": 6,
+      "equal_output_count": 4,
+      "equal_output_value": 20000000,
+      "non_equal_outputs": 2,
+      "maker_count": 4,
+      "taker_count": 1,
+      "anonymity_set": 4
+    },
+    "inputs": [
+      {
+        "address": "bc1qtaker0input0addr0123456789abcdef01234567",
+        "value": 35018000,
+        "prev_txid": "aaaa111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+        "prev_vout": 0,
+        "role": "taker"
+      },
+      {
+        "address": "bc1qmaker1input0addr0123456789abcdef01234567",
+        "value": 20100000,
+        "prev_txid": "bbbb111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+        "prev_vout": 1,
+        "role": "maker"
+      },
+      {
+        "address": "bc1qmaker2input0addr0123456789abcdef01234567",
+        "value": 20080000,
+        "prev_txid": "cccc111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+        "prev_vout": 0,
+        "role": "maker"
+      },
+      {
+        "address": "bc1qmaker3input0addr0123456789abcdef01234567",
+        "value": 20120000,
+        "prev_txid": "dddd111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+        "prev_vout": 2,
+        "role": "maker"
+      },
+      {
+        "address": "bc1qmaker4input0addr0123456789abcdef01234567",
+        "value": 20060000,
+        "prev_txid": "eeee111122223333444455556666777788889999aaaabbbbccccddddeeeeffff",
+        "prev_vout": 0,
+        "role": "maker"
+      }
+    ],
+    "outputs": [
+      {
+        "address": "bc1qmaker1output0addr123456789abcdef012345678",
+        "value": 20000000,
+        "script_type": "p2wpkh",
+        "role": "maker_equal_output",
+        "notes": "Maker 1 receives equal denomination"
+      },
+      {
+        "address": "bc1qmaker2output0addr123456789abcdef012345678",
+        "value": 20000000,
+        "script_type": "p2wpkh",
+        "role": "maker_equal_output",
+        "notes": "Maker 2 receives equal denomination"
+      },
+      {
+        "address": "bc1qmaker3output0addr123456789abcdef012345678",
+        "value": 20000000,
+        "script_type": "p2wpkh",
+        "role": "maker_equal_output",
+        "notes": "Maker 3 receives equal denomination"
+      },
+      {
+        "address": "bc1qmaker4output0addr123456789abcdef012345678",
+        "value": 20000000,
+        "script_type": "p2wpkh",
+        "role": "maker_equal_output",
+        "notes": "Maker 4 receives equal denomination"
+      },
+      {
+        "address": "bc1qtakerpaymentaddr0123456789abcdef012345678",
+        "value": 20000000,
+        "script_type": "p2wpkh",
+        "role": "taker_payment",
+        "notes": "Taker's mixed payment output (same denomination as makers to blend in)"
+      },
+      {
+        "address": "bc1qtakerchange0addr0123456789abcdef012345678",
+        "value": 14640000,
+        "script_type": "p2wpkh",
+        "role": "taker_change",
+        "notes": "Taker's change output (35018000 - 20000000 - 18000 miner fee - 360000 maker fees = 14640000)"
+      }
+    ],
+    "size": 850,
+    "weight": 1820,
+    "is_coinbase": false,
+    "maker_fee_details": {
+      "maker1_fee_earned": 100000,
+      "maker2_fee_earned": 80000,
+      "maker3_fee_earned": 120000,
+      "maker4_fee_earned": 60000,
+      "total_maker_fees": 360000,
+      "notes": "Makers keep the difference between their input and the equal output as their fee. Taker pays these fees plus the miner fee."
+    }
+  }
+}
